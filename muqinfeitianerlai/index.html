@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>母亲肥田儿來深耕_家庭菜园土壤改良_亲子农耕实践</title>
+<meta name="description" content="母亲肥田儿來深耕，讲一讲家庭菜园里母亲堆肥养土、孩子翻耕下种的真实经验，附土壤改良方法与亲子农耕实践要点。">
+<meta name="keywords" content="母亲肥田儿來深耕,家庭菜园,土壤改良,堆肥,亲子农耕">
+<meta name="author" content="母亲肥田儿來深耕">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#12453a;
+  --brand-light:#e6f3ee;
+  --accent:#c46a2f;
+  --accent-light:#fdf0e4;
+  --ink:#1c2b28;
+  --ink-soft:#4a5c58;
+  --line:#d6e2de;
+  --bg:#f6faf8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,69,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);
+  font-weight:800;letter-spacing:.04em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.7em;height:.7em;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.95rem;cursor:pointer;font-weight:600;
+}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;font-weight:600;
+  color:var(--ink-soft);transition:.2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 60%,#2c8d73);
+  color:#fff;
+  padding:clamp(2.6rem,6vw,4.5rem) 0;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 85% 15%,rgba(255,255,255,.18),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .9rem;border-radius:99px;font-size:.82rem;letter-spacing:.12em;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800;
+}
+.hero p{margin:0 0 1.6rem;color:#e2f1eb;max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:99px;font-weight:700;border:2px solid transparent;
+  transition:transform .2s ease,background .2s ease;cursor:pointer;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#a8571f;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.85rem;color:#d8ece5;margin-top:.7rem}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52em;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.95rem);margin:.4rem 0 .8rem;color:var(--brand-dark);line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-soft)}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;list-style:none;margin:0;padding:0}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.15rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand)}
+.step .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.2rem;height:2.2rem;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);
+  font-weight:800;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-dark)}
+.step p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* filter cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:99px;cursor:pointer;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--brand-dark)}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.4rem;font-size:.85rem;color:var(--ink-soft)}
+.like-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:99px;padding:.3rem .8rem;
+  cursor:pointer;font-size:.85rem;font-weight:600;color:var(--ink-soft);transition:.2s;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:var(--accent-light);border-color:var(--accent);color:var(--accent)}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:1.6rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* soil / stats */
+.soil{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.soil-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.soil figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:1.4rem}
+.stat{background:var(--brand-light);border-radius:12px;padding:.9rem 1rem}
+.stat strong{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;max-width:56rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q .icon{color:var(--accent);font-size:1.1rem;transition:transform .25s ease}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.94rem}
+.faq-a.open{max-height:24rem;padding:0 1.1rem 1.1rem}
+
+/* note / share */
+.note{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:var(--radius);
+  padding:clamp(1.4rem,3vw,2.2rem);display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+}
+.note h2{margin:0 0 .5rem;color:#fff;font-size:clamp(1.2rem,2vw,1.6rem)}
+.note p{margin:0;color:#d9ebe5;max-width:44em;font-size:.94rem}
+.note-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.btn-outline{border:2px solid rgba(255,255,255,.7);color:#fff;background:none}
+.btn-outline:hover{background:rgba(255,255,255,.15);text-decoration:none}
+
+/* footer */
+.site-footer{background:#0f3229;color:#cfe2dc;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p{margin:0 0 .6rem;font-size:.9rem;color:#a9c4bc}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;display:grid;gap:.4rem}
+.site-footer a{color:#cfe2dc}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#94b0a8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:99px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .soil-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{padding:.65rem .8rem}
+  .hero{padding:2rem 0}
+  .stats{grid-template-columns:1fr}
+  .note{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="母亲肥田儿來深耕 首页"><span class="dot" aria-hidden="true"></span>母亲肥田儿來深耕</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="active">春耕故事</a></li>
+        <li><a href="#steps">深耕四步</a></li>
+        <li><a href="#plots">菜畦实践</a></li>
+        <li><a href="#soil">土壤账本</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家庭菜园 · 亲子农耕</span>
+        <h1>母亲肥田儿來深耕</h1>
+        <p>一方小院、三口人的菜篮。母亲把厨房剩下的果皮菜叶堆成肥，孩子握着放大版小锄头学着把土翻松、把根埋深。这里的每一次下种，都从“把土养好”开始——土壤松软了，菜才长得壮，孩子也才懂得一粒种子需要多少耐心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#steps">看深耕四步法</a>
+          <a class="btn btn-ghost" href="#plots">浏览菜畦实践</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=800&q=70" alt="母亲与孩子在家庭菜园里翻松土壤、准备下种" loading="lazy" width="800" height="600">
+        <figcaption>清晨的露水还在叶上，土已经翻好了一垄。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Story</span>
+        <h2>从一筐厨余开始：母亲肥田的意义</h2>
+        <p>“母亲肥田儿來深耕”不是一句口号，而是一套在院子里反复验证的做法：先把腐熟堆肥与园土按比例翻拌均匀，再分层下种、按垄浇水。它让厨余有了去处，让孩子有了可参与的家务，也让菜畦少了许多麻烦。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="厨余果皮与落叶堆积成的腐熟堆肥" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>厨余堆肥：肥料先稳再上地</h3>
+            <p>果皮、菜叶、蛋壳与落叶分层堆放，保持微湿，冬季约两个月、夏季约四周即可腐熟。母亲总说，肥料要“稳”——气味变淡、颜色变深、抓一把松散，才适合拌进菜畦。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="孩子用小手锄翻耕家庭菜园的表层土壤" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>深耕：把板结层翻透</h3>
+            <p>深耕不是挖得越深越好，而是把 20 到 25 厘米的表层土翻松、打碎土块，让根系有下扎的空间。孩子负责“捡石子、敲土块”，母亲负责控制深度，两人轮流，一垄地约需半小时。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=700&q=70" alt="成垄的菜畦与刚浇过水的嫩绿菜苗" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>按垄定植：浇水不再靠猜</h3>
+            <p>起垄之后种子与幼苗的位置清晰，浇水顺着垄沟走，既省水又不易冲散土。母亲会在垄头插上小木牌，写清品种与日期，孩子每天负责读取“成长记录”。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Method</span>
+        <h2>深耕四步法：从配料到定植</h2>
+        <p>四个步骤按顺序做，力气活交给大人，观察与记录交给孩子，整个过程既不复杂，也不含糊。</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="num">1</span>
+          <h3>配料分拣</h3>
+          <p>厨余去油去盐，菜叶、果皮、蛋壳分开堆放，混入少量干落叶调节湿度。孩子用小手把大块菜梗剪碎，堆肥速度明显加快。</p>
+        </li>
+        <li class="step">
+          <span class="num">2</span>
+          <h3>翻拌混土</h3>
+          <p>腐熟堆肥与园土按一份比四份翻拌，均匀撒入菜畦后再翻两遍，避免局部肥力过浓烧根。</p>
+        </li>
+        <li class="step">
+          <span class="num">3</span>
+          <h3>深度翻耕</h3>
+          <p>沿垄方向逐行翻土，深度 20 至 25 厘米，把硬土块敲碎、石块拣净，让土层松软透气。</p>
+        </li>
+        <li class="step">
+          <span class="num">4</span>
+          <h3>起垄下种</h3>
+          <p>垄宽约 60 厘米，种子浅埋、覆土约两三倍种径，浇透定根水后铺一层干草保墒。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="plots">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Plots</span>
+        <h2>菜畦实践：按用途挑选方案</h2>
+        <p>点选下方标签筛选，看看不同季节、不同条件下“母亲肥田儿來深耕”的具体做法。每一条都记录了工具、周期与注意事项。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="菜畦方案筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="spring" aria-pressed="false">春季</button>
+        <button class="chip" data-filter="summer" aria-pressed="false">夏季</button>
+        <button class="chip" data-filter="kid" aria-pressed="false">亲子</button>
+        <button class="chip" data-filter="winter" aria-pressed="false">冬季</button>
+      </div>
+      <div class="card-grid" id="plotGrid">
+        <article class="card" data-cat="spring kid">
+          <img src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?auto=format&fit=crop&w=700&q=70" alt="春季菜畦里刚长出的小白菜幼苗" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>春播小白菜</h3>
+            <p>早春土壤解冻后先深耕晒垄三天，再下种。生长周期约 30 天，孩子能完整看到发芽到采收的全过程。</p>
+            <div class="card-meta">
+              <span>周期 30 天</span>
+              <button class="like-btn" data-likes="42" aria-pressed="false">♥ 42</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="summer">
+          <img src="https://images.unsplash.com/photo-1592171770524-b3b8b3c2f0b6?auto=format&fit=crop&w=700&q=70" alt="夏季覆盖干草保墒的家庭菜畦" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>夏季保墒覆盖</h3>
+            <p>高温蒸发快，深耕后铺一层两指厚的干稻草，浇水次数从每天一次减为隔天一次，土表不易板结。</p>
+            <div class="card-meta">
+              <span>周期 45 天</span>
+              <button class="like-btn" data-likes="36" aria-pressed="false">♥ 36</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="kid spring">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=700&q=70" alt="孩子在菜园里用小木牌记录种植日期" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>亲子小垄体验</h3>
+            <p>一平方米的小垄，从堆肥到采收全程由孩子主导翻土与记录。小锄头、量尺、木牌是标配，安全又省力。</p>
+            <div class="card-meta">
+              <span>周期 25 天</span>
+              <button class="like-btn" data-likes="58" aria-pressed="false">♥ 58</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="winter">
+          <img src="https://images.unsplash.com/photo-1461354464878-ad92f492a5a0?auto=format&fit=crop&w=700&q=70" alt="冬季翻耕后的菜畦与土壤改良后的松软土块" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>冬翻养土</h3>
+            <p>不种菜也不闲着：深耕后让土块自然冻融，来年春天土质松软，配合腐熟堆肥效果更好，还能减少虫卵。</p>
+            <div class="card-meta">
+              <span>周期 立春前</span>
+              <button class="like-btn" data-likes="29" aria-pressed="false">♥ 29</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="summer kid">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=700&q=70" alt="夏季腐熟堆肥与拌土现场" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>夏季滚堆追肥</h3>
+            <p>高温季节每周翻堆一次，腐熟更快。少量多次追肥，配合深耕后的松土，叶菜长势平稳不徒长。</p>
+            <div class="card-meta">
+              <span>周期 28 天</span>
+              <button class="like-btn" data-likes="31" aria-pressed="false">♥ 31</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="spring">
+          <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=700&q=70" alt="春季深耕后的垄沟与正在浇水的菜苗" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <h3>春耕起垄定植</h3>
+            <p>垄高约 15 厘米，沟渠清晰，浇水沿沟渗入。定植后三天内保持土壤湿润，成活率明显提高。</p>
+            <div class="card-meta">
+              <span>周期 40 天</span>
+              <button class="like-btn" data-likes="47" aria-pressed="false">♥ 47</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty" id="emptyTip" hidden>当前标签下暂无方案，请切换其他分类查看。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="soil" id="soil">
+    <div class="wrap soil-grid">
+      <div>
+        <div class="section-head">
+          <span class="kicker">Soil</span>
+          <h2>土壤账本：看得见的改良结果</h2>
+          <p>从第一年只堆肥不翻耕，到如今每季深耕一次，菜畦的土色由浅黄转为深褐，抓一把能成团、一捏就散。孩子把这些变化记在本子上，比纸上的道理更有说服力。</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>20–25cm</strong><span>深耕深度，松土不伤底层</span></div>
+          <div class="stat"><strong>1 : 4</strong><span>腐熟堆肥与园土的翻拌比例</span></div>
+          <div class="stat"><strong>4 周</strong><span>夏季橱余腐熟的大致周期</span></div>
+          <div class="stat"><strong>2 次</strong><span>每季翻拌混土次数</span></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=70" alt="改良后的深褐色菜畦土壤与整齐的垄沟" loading="lazy" width="800" height="533">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于堆肥、深耕与亲子参与的疑问，按实际操作整理如下。</p>
+      </div>
+      <ul class="faq-list">
+        <li class="faq-item">
+          <button class="faq-q" aria-expanded="false">堆肥没腐熟能直接下地吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">不建议。未腐熟的厨余在土里继续发酵会发热、消耗氧气，容易伤根。判断标准是气味变淡、颜色深褐、抓起来松散不黏手。</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" aria-expanded="false">孩子翻耕要多深才安全？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">孩子用小锄头翻表层 5 至 8 厘米即可，负责拣石块、敲土块和记录；20 厘米以上的深耕由大人完成，避免手腕负担过重。</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" aria-expanded="false">深耕后多久可以下种？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">翻拌混土后静置两到三天再下种，让土壤水分与肥力稳定；若土壤过干，下种前先浇一次透水再晾半天。</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" aria-expanded="false">阳台种菜也能深耕吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以，但深度受容器限制。选深 30 厘米以上的种植箱，用小型铲把土翻松 15 厘米，配合腐熟堆肥同样有效。</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="note">
+        <div>
+          <h2>把这一季的深耕记录下来</h2>
+          <p>复制本页链接分享给同样在种菜的朋友，或者收藏起来，等下一次翻土时对照着做。</p>
+        </div>
+        <div class="note-actions">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制链接</button>
+          <button class="btn btn-outline" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>母亲肥田儿來深耕</h3>
+      <p>一个记录家庭菜园土壤改良与亲子农耕实践的品牌站点，围绕堆肥养土、深耕松土、按垄定植持续更新。</p>
+      <p>更新时间：2026 年 12 月 24 日</p>
+    </div>
+    <div>
+      <h3>内容导航</h3>
+      <ul>
+        <li><a href="#story">春耕故事</a></li>
+        <li><a href="#steps">深耕四步法</a></li>
+        <li><a href="#plots">菜畦实践</a></li>
+        <li><a href="#soil">土壤账本</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>关键词</h3>
+      <ul>
+        <li>母亲肥田儿來深耕</li>
+        <li>家庭菜园土壤改良</li>
+        <li>厨余堆肥与深耕</li>
+        <li>亲子农耕实践</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 母亲肥田儿來深耕 · 菜畦深耕实践记录</span>
+    <span>关键词：母亲肥田儿來深耕、土壤改良、堆肥养土</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#plotGrid .card');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.dataset.filter, shown=0;
+      cards.forEach(function(card){
+        var cats=card.dataset.cat||'';
+        var ok=(f==='all')||cats.indexOf(f)>-1;
+        card.style.display=ok?'':'none';
+        if(ok) shown++;
+      });
+      emptyTip.hidden=shown>0;
+    });
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      var n=parseInt(btn.dataset.likes,10);
+      n=on?n-1:n+1;
+      btn.dataset.likes=n;
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.textContent='♥ '+n;
+    });
+  });
+
+  var faqBtns=document.querySelectorAll('.faq-q');
+  faqBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var panel=btn.nextElementSibling;
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',open?'false':'true');
+      panel.classList.toggle('open',!open);
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toast._t);
+    toast._t=setTimeout(function(){toast.classList.remove('show')},2200);
+  }
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，去分享给种菜的朋友吧')},function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制')}catch(e){showToast('复制失败，请手动复制')}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.getAttribute('aria-pressed')==='true';
+    favBtn.setAttribute('aria-pressed',on?'false':'true');
+    favBtn.textContent=on?'☆ 收藏':'★ 已收藏';
+    showToast(on?'已取消收藏':'已收藏本页，下次翻土时再看');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>400);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.example.com/#website",
+      "url":"https://www.example.com/",
+      "name":"母亲肥田儿來深耕",
+      "description":"家庭菜园土壤改良与亲子农耕实践记录，讲解厨余堆肥、深耕松土与按垄定植方法。",
+      "inLanguage":"zh-CN",
+      "dateModified":"2026-12-24"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.example.com/#org",
+      "name":"母亲肥田儿來深耕",
+      "url":"https://www.example.com/",
+      "description":"专注家庭菜园土壤改良与亲子农耕实践的内容品牌。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"堆肥没腐熟能直接下地吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不建议。未腐熟厨余在土中继续发酵会发热并消耗氧气，容易伤根。腐熟标准是气味变淡、颜色深褐、抓起来松散不黏手。"}
+        },
+        {
+          "@type":"Question",
+          "name":"孩子翻耕要多深才安全？",
+          "acceptedAnswer":{"@type":"Answer","text":"孩子用小锄头翻表层 5 至 8 厘米即可，负责拣石块、敲土块和记录；20 厘米以上深耕由大人完成。"}
+        },
+        {
+          "@type":"Question",
+          "name":"深耕后多久可以下种？",
+          "acceptedAnswer":{"@type":"Answer","text":"翻拌混土后静置两到三天再下种，让土壤水分与肥力稳定；土壤过干时先浇透水再晾半天。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
